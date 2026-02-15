@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Tasks Hub</title>
+    <link rel="stylesheet" href="styles.css" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Tasks Hub</h1>
+            <p>Payment, Split Bills & UPI Management</p>
+        </header>
+
+        <div class="tasks-grid">
+            <div class="task-card" onclick="goTo('payment.html')">
+                <div class="task-icon">💳</div>
+                <h3>Payment</h3>
+                <p>Track and manage online payments</p>
+            </div>
+
+            <div class="task-card" onclick="goTo('split-bill.html')">
+                <div class="task-icon">📊</div>
+                <h3>Split Bill</h3>
+                <p>Divide expenses among group members</p>
+            </div>
+
+            <div class="task-card" onclick="goTo('upi.html')">
+                <div class="task-icon">📱</div>
+                <h3>UPI QR Generator</h3>
+                <p>Generate QR codes for UPI payments</p>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 20px;">
+            <a href="index.html" class="btn btn-small">Back to Expense Tracker</a>
+        </div>
+    </div>
+
+    <script src="tasks.js"></script>
+</body>
+
+</html>

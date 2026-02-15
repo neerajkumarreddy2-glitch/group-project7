@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>UPI QR Generator</title>
+    <link rel="stylesheet" href="styles.css" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode.js/1.5.3/qrcode.min.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>UPI QR Generator</h1>
+            <p>Generate QR codes for quick UPI payments</p>
+        </header>
+
+        <section class="card">
+            <h2>Generate UPI QR Code</h2>
+            <form id="upi-form">
+                <div class="form-row">
+                    <label>UPI ID (e.g., yourname@upi)</label>
+                    <input type="text" id="upi-id" placeholder="name@bankname" required />
+                </div>
+                <div class="form-row">
+                    <label>Recipient Name (Optional)</label>
+                    <input type="text" id="recipient-name" placeholder="Your name" />
+                </div>
+                <div class="form-row">
+                    <label>Amount (₹) (Optional)</label>
+                    <input type="number" id="upi-amount" min="0" step="0.01"
+                        placeholder="Leave blank for variable amount" />
+                </div>
+                <div class="form-row">
+                    <label>Transaction Reference (Optional)</label>
+                    <input type="text" id="upi-ref" placeholder="e.g., Invoice123" />
+                </div>
+                <button type="submit" class="btn">Generate QR Code</button>
+            </form>
+        </section>
+
+        <section class="card" id="qr-section" style="display: none; text-align: center;">
+            <h2>Your UPI QR Code</h2>
+            <div id="qrcode"
+                style="display: inline-block; margin: 20px 0; padding: 12px; background: white; border-radius: 8px;">
+            </div>
+            <div id="upi-string"
+                style="margin-top: 12px; padding: 8px; background: #1f2937; border-radius: 6px; font-family: monospace; word-break: break-all;">
+            </div>
+            <button id="download-btn" class="btn" style="margin-top: 16px;">Download QR Code</button>
+        </section>
+
+        <div style="text-align: center; margin-top: 20px;">
+            <a href="tasks.html" class="btn btn-small">Back to Tasks</a>
+        </div>
+    </div>
+
+    <script src="upi.js"></script>
+</body>
+
+</html>

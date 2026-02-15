@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Split Bill Calculator</title>
+    <link rel="stylesheet" href="styles.css" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Split Bill Calculator</h1>
+            <p>Divide expenses among group members</p>
+        </header>
+
+        <section class="card">
+            <h2>Add Expense to Split</h2>
+            <form id="split-form">
+                <div class="form-row">
+                    <label>Description</label>
+                    <input type="text" id="split-description" placeholder="e.g., Dinner at restaurant" required />
+                </div>
+                <div class="form-row">
+                    <label>Total Amount (₹)</label>
+                    <input type="number" id="split-amount" min="1" step="0.01" required />
+                </div>
+                <div class="form-row">
+                    <label>Who Paid?</label>
+                    <input type="text" id="paid-by" placeholder="Payer name" required />
+                </div>
+                <div class="form-row">
+                    <label>Number of People (including payer)</label>
+                    <input type="number" id="num-people" min="2" value="2" required />
+                </div>
+                <div class="form-row">
+                    <label>Split Members (comma-separated names)</label>
+                    <input type="text" id="split-members" placeholder="John, Jane, Mike" required />
+                </div>
+                <button type="submit" class="btn">Calculate Split</button>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>Recent Splits</h2>
+            <div id="splits-list"></div>
+        </section>
+
+        <div style="text-align: center; margin-top: 20px;">
+            <a href="tasks.html" class="btn btn-small">Back to Tasks</a>
+        </div>
+    </div>
+
+    <script src="split-bill.js"></script>
+</body>
+
+</html>

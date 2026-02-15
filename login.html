@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Team Login</title>
+    <link rel="stylesheet" href="styles.css" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+</head>
+
+<body>
+    <div class="login-container">
+        <div class="login-card card">
+            <h2>Team Login</h2>
+
+            <div class="avatar-wrap">
+                <div class="avatar">
+                    <img id="profile-img" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="
+                        alt="Profile photo">
+                </div>
+            </div>
+
+            <div id="greeting" class="greeting">Welcome — please sign in</div>
+
+            <form id="login-form" class="login-form">
+                <input id="name" type="text" placeholder="Your name" required />
+                <input id="email" type="email" placeholder="Team email" required />
+                <button type="submit" class="btn">Sign in</button>
+            </form>
+
+            <a href="tasks.html" class="small-link">Go to Tasks Hub →</a>
+        </div>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+
+</html>
